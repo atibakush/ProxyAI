@@ -4,6 +4,12 @@ A universal LLM proxy server. Every HTTP request is handled entirely by Claude â
 
 ---
 
+## License
+
+MIT â€” free to use, modify, and distribute. If you intend to use this commercially, please reach out first at atibakush@gmail.com.
+
+---
+
 ## Requirements
 
 - Python 3.9+

@@ -1,0 +1,6 @@
+api.key
+*.log
+__pycache__/
+.claude/
+claude.MD
+todos/app.db
